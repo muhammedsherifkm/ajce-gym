@@ -15,6 +15,8 @@ npm run dev
 
 Open the local URL shown by Vite. Drag to orbit, scroll to zoom, click a model or search the directory to focus a station. The `#station-name` URL fragment opens a station directly.
 
+The public GitHub Pages site is [njansanjay.github.io/ajce-gym](https://njansanjay.github.io/ajce-gym/).
+
 ## Build
 
 ```sh
