@@ -32,3 +32,15 @@
 @keyframes body-squat{50%{transform:translateY(26px) scaleY(.88)}}
 @keyframes body-hinge{50%{transform:rotate(15deg)}}
 .hero-content h1 em{color:#211d1d}
+.animation-stage.video-active{display:block;background:#0d0d0e;min-height:540px}
+.reference-iframe{position:absolute;top:50%;left:0;width:100%;aspect-ratio:16/9;height:auto;transform:translateY(-50%);border:0;background:#0d0d0e}
+.home-preview-video{width:100%;height:100%;border:0;background:#0d0d0e}
+.animation-controls a{color:#f6b294;text-decoration:underline;text-underline-offset:4px;font-size:11px;font-weight:800}
+.reference-card{background:#e9dfd5;border:1px solid #d2c3b7;border-radius:12px;padding:34px;display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.reference-card>span{font-size:10px;letter-spacing:.2em;font-weight:800;color:#9c4932}
+.reference-card strong{font-family:'Space Grotesk',sans-serif;font-size:25px;line-height:1.15}
+.reference-card small{color:#665e59;font-size:12px}
+.reference-card p{margin:10px 0;color:#6d3b2d;font-size:13px;line-height:1.5}
+.reference-card a{color:#ae4d30;font-size:12px;font-weight:800;text-decoration:underline;text-underline-offset:4px;margin-top:8px}
+@media(max-width:800px){.animation-stage.video-active{min-height:0;aspect-ratio:16/9;flex:none}.reference-iframe{top:0;height:100%;transform:none}}
+@media(max-width:560px){.reference-card{padding:25px}}

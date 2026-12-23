@@ -1,6 +1,6 @@
 # AJCE Gym machine guides
 
-A QR-ready guide for all 57 physical stations in the AJCE gym. Each station has a unique address and a page with setup, an illustrated looping movement cue, common mistakes, and a downloadable SVG QR code.
+A QR-ready guide for all 57 physical stations in the AJCE gym. Each station has a unique address, setup notes, common mistakes, and a downloadable SVG QR code. The 50 identified stations also have embedded, looping exercise demonstrations.
 
 **Live site:** https://njansanjay.github.io/ajce-gym/
 
@@ -30,7 +30,9 @@ node scripts/export-qr-links.mjs
 - `src/data.js`: physical station inventory from the photo and video survey.
 - `src/catalog.js`: guide families and unique slugs.
 - `src/guides.js`: setup, motion, mistakes, and cues.
-- `src/motion.js`: original looping SVG motion illustrations.
+- `src/demoVideos.js`: verified YouTube demonstration matches by exercise family.
+- `VIDEO_SOURCES.md`: the demonstration titles, channels, and original links.
+- `src/motion.js`: identification graphic for stations awaiting confirmation.
 - `src/videoLinks.js`: optional owner-provided YouTube links, keyed by slug.
 
-The movement loops are schematic. They are not a video of the gym's exact equipment. Stations with uncertain identities are explicitly marked for a staff check. Do not print QR stickers for those stations until their identities are confirmed. See `EQUIPMENT.md` for the inventory.
+Exercise videos are embedded from their original YouTube channels. The filmed equipment may differ from AJCE machines. Stations with uncertain identities are explicitly marked for a staff check. Do not print QR stickers for those stations until their identities are confirmed. See `EQUIPMENT.md` for the inventory.
