@@ -2,9 +2,10 @@
 
 An interactive, photo-based walkthrough of the AJCE gym floor. It includes 57 selectable exercise stations, a central aisle, free-weight corner, mirrors, windows, structural columns, and an editable Blender scene.
 
-The room size and exact station locations are estimates from 63 photos, five walkthrough videos, and owner notes from the earlier "Name Gym Machines" chat. Uncertain equipment types are marked in the directory.
+The room size and station locations are estimates from the photo survey, the supplied walkthroughs, and owner notes from the earlier "Name Gym Machines" chat. The room appearance was kept from the first preview while equipment positions were revised. Uncertain equipment types are marked in the directory.
 
 The full category counts and machine list are in [EQUIPMENT.md](EQUIPMENT.md).
+The placement evidence and coordinate convention are in [LAYOUT.md](LAYOUT.md).
 
 ## Run the website
 

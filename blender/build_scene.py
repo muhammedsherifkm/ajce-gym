@@ -79,12 +79,12 @@ for y in (-10,-3,4,11):
     bar('Truss right',(15,y,5.2),(0,y,8),.15,MAT['black'])
     bar('Truss center',(0,y,5.2),(0,y,8),.09,MAT['black'])
 
-cube('Free weight platform', (-7.8,-10.6,.04), (12,4.5,.08), MAT['black'])
-for n, y in enumerate((-12.1,-11.05)):
+cube('Free weight platform', (9.8,8.55,.04), (9.7,8,.08), MAT['black'])
+for n, y in enumerate((6.7,10.6)):
     for z in (.65,1.08):
-        cube('Dumbbell rack shelf', (-9.1,y,z), (4,.4,.08), MAT['metal'])
+        cube('Dumbbell rack shelf', (12.3,y,z), (.4,4,.08), MAT['metal'])
     for i in range(12):
-        cube('Dumbbell pair',(-10.8+i*.3,y,1.25),(.18,.25,.18),MAT['black'])
+        cube('Dumbbell pair',(12.3,y-1.65+i*.3,1.25),(.25,.18,.18),MAT['black'])
 
 for s in STATIONS:
     # One editable collection per station; the simple geometry conveys type and position.

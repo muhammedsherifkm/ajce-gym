@@ -10,5 +10,10 @@ const count=await page.locator('.machine-item').count();
 console.log(JSON.stringify({title:await page.title(),count,canvas:await page.locator('canvas').count(),errors}));
 await page.getByRole('searchbox').fill('leg press');
 console.log('leg press search results:',await page.locator('.machine-item').count());
+if(process.env.AJCE_CAPTURE_PLAN){
+  await page.getByRole('button',{name:'Floor plan'}).click();
+  await page.waitForTimeout(1100);
+  await page.screenshot({path:process.env.AJCE_CAPTURE_PLAN});
+}
 await browser.close();
 if(errors.length||count!==57)process.exitCode=1;
