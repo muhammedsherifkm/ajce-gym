@@ -3,7 +3,7 @@ const browser = await chromium.launch({headless:true, executablePath:'C:/Program
 const page = await browser.newPage({viewport:{width:1600,height:900},deviceScaleFactor:1});
 const errors=[];
 page.on('pageerror', e=>errors.push(e.message));
-await page.goto('http://localhost:5173/ajce-gym/',{waitUntil:'networkidle'});
+await page.goto(process.env.AJCE_URL ?? 'http://localhost:5173/ajce-gym/',{waitUntil:'networkidle'});
 await page.waitForTimeout(1500);
 await page.screenshot({path:'preview.png'});
 const count=await page.locator('.machine-item').count();
