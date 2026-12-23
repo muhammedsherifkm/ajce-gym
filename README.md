@@ -4,6 +4,8 @@ An interactive, photo-based walkthrough of the AJCE gym floor. It includes 57 se
 
 The room size and exact station locations are estimates from 63 photos, five walkthrough videos, and owner notes from the earlier "Name Gym Machines" chat. Uncertain equipment types are marked in the directory.
 
+The full category counts and machine list are in [EQUIPMENT.md](EQUIPMENT.md).
+
 ## Run the website
 
 ```sh
