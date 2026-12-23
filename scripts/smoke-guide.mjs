@@ -3,7 +3,7 @@ import { machines } from '../src/catalog.js';
 import { existsSync } from 'node:fs';
 
 const browser=await chromium.launch({headless:true,executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe'});
-const base='http://localhost:4173/ajce-gym/';
+const base=process.env.AJCE_SMOKE_BASE??'http://localhost:4173/ajce-gym/';
 const errors=[];
 try{
   const page=await browser.newPage({viewport:{width:1440,height:900},deviceScaleFactor:1});
