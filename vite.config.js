@@ -13,6 +13,8 @@ function machinePages(){
       const page=html.replace(/<title>.*?<\/title>/,`<title>${m.name.replaceAll('&','&amp;')} | AJCE Gym</title>`);
       await writeFile(resolve(dir,'index.html'),page);
     }));
+    await mkdir(resolve(out,'workouts'),{recursive:true});
+    await writeFile(resolve(out,'workouts/index.html'),html);
     await writeFile(resolve(out,'404.html'),html);
   }};
 }

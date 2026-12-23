@@ -4,3 +4,5 @@ dist/
 *.blend1
 .edge-test/
 preview.png
+
+public/videos/

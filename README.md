@@ -36,3 +36,9 @@ node scripts/export-qr-links.mjs
 - `src/videoLinks.js`: optional owner-provided YouTube links, keyed by slug.
 
 Exercise videos are embedded from their original YouTube channels. The filmed equipment may differ from AJCE machines. Stations with uncertain identities are explicitly marked for a staff check. Do not print QR stickers for those stations until their identities are confirmed. See `EQUIPMENT.md` for the inventory.
+
+## Workout GIF library
+
+Browse all 1,324 named exercises at `/ajce-gym/workouts/`. The local `videos/` folder is matched against `data/exercises.json`. `WORKOUT_CATALOG.csv` lists names, equipment, target muscles, file paths and frame counts. `WORKOUT_ANALYSIS.json` contains counts and integrity results. Run `python scripts/analyze-workouts.py` to regenerate the catalog (requires Pillow).
+
+GIFs are shown at their original 180 × 180 resolution with Gym visual attribution. The owner confirmed permission to publish. The source dataset license and media notice are preserved in `data/`. Build copies the local GIFs into the public assets. Dataset names are original metadata, not a certification of every movement label. Machine matches were visually reviewed; generic variations are marked on the page.

@@ -1,0 +1,51 @@
+{
+  "total": 1324,
+  "localGifCount": 1324,
+  "missingOrUnreadable": [],
+  "dimensions": {
+    "(180, 180)": 1324
+  },
+  "totalFrames": 17194,
+  "byBodyPart": {
+    "waist": 169,
+    "upper legs": 227,
+    "back": 203,
+    "lower legs": 59,
+    "chest": 163,
+    "upper arms": 292,
+    "cardio": 29,
+    "shoulders": 143,
+    "lower arms": 37,
+    "neck": 2
+  },
+  "byEquipment": {
+    "body weight": 325,
+    "cable": 157,
+    "leverage machine": 81,
+    "assisted": 15,
+    "medicine ball": 13,
+    "stability ball": 28,
+    "band": 54,
+    "barbell": 154,
+    "rope": 10,
+    "dumbbell": 294,
+    "ez barbell": 23,
+    "sled machine": 15,
+    "upper body ergometer": 1,
+    "kettlebell": 41,
+    "olympic barbell": 2,
+    "weighted": 36,
+    "bosu ball": 3,
+    "resistance band": 7,
+    "roller": 8,
+    "skierg machine": 1,
+    "hammer": 1,
+    "smith machine": 48,
+    "wheel roller": 2,
+    "stationary bike": 1,
+    "tire": 1,
+    "trap bar": 1,
+    "elliptical machine": 1,
+    "stepmill machine": 1
+  }
+}

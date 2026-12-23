@@ -17,8 +17,8 @@ try{
   if(await page.locator('.machine-card:visible').count()!==1)throw new Error('Search did not isolate pec deck');
   await page.goto(base+'pecdeck/');
   await page.locator('.guide-hero h1').waitFor();
-  await page.locator('.reference-iframe').waitFor();
-  if(!(await page.locator('.reference-iframe').getAttribute('src')).includes('eGjt4lk6g34'))throw new Error('Wrong pec deck demo');
+  await page.locator('#machine-gif').waitFor();
+  if(!(await page.locator('#machine-gif').getAttribute('src')).includes('0596'))throw new Error('Wrong pec deck GIF');
   await page.screenshot({path:'guide-pecdeck.png',fullPage:true});
   await page.locator('#show-qr').click();
   await page.locator('#qr-art svg').waitFor();
