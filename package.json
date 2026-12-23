@@ -8,11 +8,11 @@
     "build": "vite build",
     "preview": "vite preview --host 0.0.0.0"
   },
-  "dependencies": {
-    "three": "^0.182.0"
-  },
   "devDependencies": {
     "playwright": "^1.66.1",
     "vite": "^7.3.0"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.4"
   }
 }

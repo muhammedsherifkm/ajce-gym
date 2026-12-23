@@ -1,5 +1,23 @@
 import { defineConfig } from 'vite';
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { resolve } from 'node:path';
+import { machines } from './src/catalog.js';
+
+function machinePages(){
+  return {name:'machine-pages',apply:'build',async closeBundle(){
+    const out=resolve('dist');
+    const html=await readFile(resolve(out,'index.html'),'utf8');
+    await Promise.all(machines.map(async m=>{
+      const dir=resolve(out,m.slug);
+      await mkdir(dir,{recursive:true});
+      const page=html.replace(/<title>.*?<\/title>/,`<title>${m.name.replaceAll('&','&amp;')} | AJCE Gym</title>`);
+      await writeFile(resolve(dir,'index.html'),page);
+    }));
+    await writeFile(resolve(out,'404.html'),html);
+  }};
+}
 
 export default defineConfig({
-  base: '/ajce-gym/'
+  base: '/ajce-gym/',
+  plugins:[machinePages()]
 });

@@ -1,36 +1,36 @@
-# AJCE Gym 3D preview
+# AJCE Gym machine guides
 
-An interactive, photo-based walkthrough of the AJCE gym floor. It includes 57 selectable exercise stations, a central aisle, free-weight corner, mirrors, windows, structural columns, and an editable Blender scene.
+A QR-ready guide for all 57 physical stations in the AJCE gym. Each station has a unique address and a page with setup, an illustrated looping movement cue, common mistakes, and a downloadable SVG QR code.
 
-The room size and station locations are estimates from the photo survey, the supplied walkthroughs, and owner notes from the earlier "Name Gym Machines" chat. The room appearance was kept from the first preview while equipment positions were revised. Uncertain equipment types are marked in the directory.
+**Live site:** https://njansanjay.github.io/ajce-gym/
 
-The full category counts and machine list are in [EQUIPMENT.md](EQUIPMENT.md).
-The placement evidence and coordinate convention are in [LAYOUT.md](LAYOUT.md).
+The earlier 3D room version is preserved on the `3d-envronemnt` branch.
 
-## Run the website
+## Local development
 
 ```sh
 npm install
 npm run dev
 ```
 
-Open the local URL shown by Vite. Drag to orbit, scroll to zoom, click a model or search the directory to focus a station. The `#station-name` URL fragment opens a station directly.
-
-The public GitHub Pages site is [njansanjay.github.io/ajce-gym](https://njansanjay.github.io/ajce-gym/).
-
-## Build
+## Production build
 
 ```sh
 npm run build
 ```
 
-The production files appear in `dist/`.
-
-## Rebuild the Blender scene
+The Vite build creates `dist/index.html` and a real `index.html` for every station path. This allows direct QR visits on GitHub Pages. `QR_LINKS.csv` lists all addresses. Regenerate it after editing the inventory:
 
 ```sh
-node scripts/export-data.mjs
-blender --background --python blender/build_scene.py
+node scripts/export-qr-links.mjs
 ```
 
-Open `blender/ajce-gym.blend` in Blender. Each station has its own collection for editing. The web renderer in `src/main.js` uses the same `src/data.js` station layout, but has more detailed live geometry.
+## Editing guides and videos
+
+- `src/data.js`: physical station inventory from the photo and video survey.
+- `src/catalog.js`: guide families and unique slugs.
+- `src/guides.js`: setup, motion, mistakes, and cues.
+- `src/motion.js`: original looping SVG motion illustrations.
+- `src/videoLinks.js`: optional owner-provided YouTube links, keyed by slug.
+
+The movement loops are schematic. They are not a video of the gym's exact equipment. Stations with uncertain identities are explicitly marked for a staff check. Do not print QR stickers for those stations until their identities are confirmed. See `EQUIPMENT.md` for the inventory.
