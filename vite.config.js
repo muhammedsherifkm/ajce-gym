@@ -15,6 +15,8 @@ function machinePages(){
     }));
     await mkdir(resolve(out,'workouts'),{recursive:true});
     await writeFile(resolve(out,'workouts/index.html'),html);
+    const groups=JSON.parse(await readFile(resolve('public/workout-groups.json'),'utf8'));
+    await Promise.all(groups.map(async g=>{const dir=resolve(out,'workouts',g.slug);await mkdir(dir,{recursive:true});await writeFile(resolve(dir,'index.html'),html);}));
     await writeFile(resolve(out,'404.html'),html);
   }};
 }

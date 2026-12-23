@@ -7,7 +7,7 @@
     "dev": "vite --host 0.0.0.0",
     "build": "vite build",
     "preview": "vite preview --host 0.0.0.0",
-    "prebuild": "node scripts/prepare-workouts.mjs"
+    "prebuild": "node scripts/group-workouts.mjs && node scripts/prepare-workouts.mjs"
   },
   "devDependencies": {
     "playwright": "^1.66.1",

@@ -25,7 +25,7 @@ try{
   if(!(await page.locator('#qr-url').textContent()).endsWith('/pecdeck/'))throw new Error('Wrong QR URL');
   await page.locator('#qr-close').click();
   await page.goto(base+'red-seated-upper-body-press/');
-  await page.locator('.video-placeholder').waitFor();
+  await page.locator('.no-video').waitFor();
   if(await page.locator('.reference-iframe').count())throw new Error('Unidentified station has a demo');
   const mobile=await browser.newPage({viewport:{width:390,height:844},deviceScaleFactor:1});
   mobile.on('pageerror',e=>errors.push(e.message));

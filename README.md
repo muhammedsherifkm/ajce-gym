@@ -42,3 +42,9 @@ Exercise videos are embedded from their original YouTube channels. The filmed eq
 Browse all 1,324 named exercises at `/ajce-gym/workouts/`. The local `videos/` folder is matched against `data/exercises.json`. `WORKOUT_CATALOG.csv` lists names, equipment, target muscles, file paths and frame counts. `WORKOUT_ANALYSIS.json` contains counts and integrity results. Run `python scripts/analyze-workouts.py` to regenerate the catalog (requires Pillow).
 
 GIFs are shown at their original 180 × 180 resolution with Gym visual attribution. The owner confirmed permission to publish. The source dataset license and media notice are preserved in `data/`. Build copies the local GIFs into the public assets. Dataset names are original metadata, not a certification of every movement label. Machine matches were visually reviewed; generic variations are marked on the page.
+
+## Current interface
+
+AJCE-GYM uses the supplied club logo in the header and browser icon. Machine display names omit colors; existing QR URLs remain valid. Machine cards use static movement thumbnails (unidentified stations use the club logo). The movement panel shows a clean GIF next to an embedded reference video when a matching video is available. GIF attribution sits below the panel.
+
+All 1,324 exercises remain searchable by their individual names. `public/workout-groups.json` organizes them into 1,150 movement guides, with 141 groups containing variants. Grouping is conservative: equipment and movement stay the same while explicit one-arm, grip, and numbered variants can share a guide. Workout links select the requested variation, and related GIFs appear together for comparison. Video coverage comes from the curated exercise matches; exercises without a verified match show a clear empty state.

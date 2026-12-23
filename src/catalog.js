@@ -76,6 +76,7 @@ const slugOverrides = {
 
 const machines=stations.map((station,index)=>({
   ...station,
+  name:station.name.replace(/\b(?:black|red|white|gray)\b\s*(?:\/\s*)?/gi,'').replace(/\s+/g,' ').trim().replace(/^./,c=>c.toUpperCase()),
   number:index+1,
   slug:slugOverrides[station.name] ?? station.id,
   family:familyByName[station.name],
