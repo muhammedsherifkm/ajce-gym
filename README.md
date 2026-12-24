@@ -60,3 +60,7 @@ The homepage and `/exercise/` show all 1,324 individual exercises. `/machines/` 
 `EXERCISE_VIDEO_LINKS.csv` is the reviewable per-exercise source list. Source metadata is collected by `scripts/source-youtube*.py`; `scripts/export-exercise-videos.mjs` applies the title conflict checks and playback limits. `scripts/check-exercise-focus.mjs` checks routes, synchronized variations, thumbnail coverage, and the clip duration limits.
 
 Current source coverage and outstanding exercises are recorded in `VIDEO_COVERAGE.json` and `EXERCISE_VIDEO_LINKS.csv`. The audit distinguishes curated playback checks from automated title matching.
+
+The YouTube player also enforces the selected playback window when seeking or replaying. Run `node scripts/check-clip-window.mjs` to verify stopping and seek boundaries. Native clips can be shorter than 40 seconds; no embedded window exceeds 60 seconds.
+
+`public/workout-review-overrides.json` holds visual-review corrections to four foam-roll names, muscle labels, and instructions. Original dataset names remain searchable, and existing exercise addresses stay valid.

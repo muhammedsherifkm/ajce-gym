@@ -1,7 +1,7 @@
 {
   "total": 1324,
-  "matched": 1286,
-  "needsSource": 38,
+  "matched": 1302,
+  "needsSource": 22,
   "method": "Curated matches plus automatic exercise-title and duration checks; not a visual review of all videos. Exact-title Shorts without duration metadata and longer exact-name demonstrations use a 40-second embedded playback window.",
   "exercises": [
     {
@@ -84,9 +84,9 @@
     {
       "exerciseId": "3214",
       "name": "arms apart circular toe touch (male)",
-      "status": "needs-source",
-      "url": "",
-      "seconds": null
+      "status": "matched",
+      "url": "https://www.youtube.com/watch?v=yhLb32NVF6c",
+      "seconds": 44
     },
     {
       "exerciseId": "3204",
@@ -553,9 +553,9 @@
     {
       "exerciseId": "1000",
       "name": "band single leg reverse calf raise",
-      "status": "needs-source",
-      "url": "",
-      "seconds": null
+      "status": "matched",
+      "url": "https://www.youtube.com/watch?v=VUBdYSRteY8",
+      "seconds": 26
     },
     {
       "exerciseId": "1001",
@@ -1442,9 +1442,9 @@
     {
       "exerciseId": "2798",
       "name": "barbell squat jump step rear lunge",
-      "status": "needs-source",
-      "url": "",
-      "seconds": null
+      "status": "matched",
+      "url": "https://www.youtube.com/watch?v=l-usNjxLano",
+      "seconds": 26
     },
     {
       "exerciseId": "0103",
@@ -2317,9 +2317,9 @@
     {
       "exerciseId": "1635",
       "name": "cable one arm reverse preacher curl",
-      "status": "needs-source",
-      "url": "",
-      "seconds": null
+      "status": "matched",
+      "url": "https://www.youtube.com/watch?v=ZZuQkWnWGjI",
+      "seconds": 20
     },
     {
       "exerciseId": "0193",
@@ -2471,9 +2471,9 @@
     {
       "exerciseId": "2406",
       "name": "cable reverse grip triceps pushdown (sz-bar) (with arm blaster)",
-      "status": "needs-source",
-      "url": "",
-      "seconds": null
+      "status": "matched",
+      "url": "https://www.youtube.com/watch?v=n-0uCkPuJQk",
+      "seconds": 10
     },
     {
       "exerciseId": "1413",
@@ -2807,9 +2807,9 @@
     {
       "exerciseId": "1727",
       "name": "cable standing reverse grip one arm overhead tricep extension",
-      "status": "needs-source",
-      "url": "",
-      "seconds": null
+      "status": "matched",
+      "url": "https://www.youtube.com/watch?v=5z5vM7j5LOk",
+      "seconds": 20
     },
     {
       "exerciseId": "0234",
@@ -4354,9 +4354,9 @@
     {
       "exerciseId": "0367",
       "name": "dumbbell over bench one arm wrist curl",
-      "status": "needs-source",
-      "url": "",
-      "seconds": null
+      "status": "matched",
+      "url": "https://www.youtube.com/watch?v=hheK-jpEd5w",
+      "seconds": 14
     },
     {
       "exerciseId": "0368",
@@ -4613,9 +4613,9 @@
     {
       "exerciseId": "1676",
       "name": "dumbbell seated alternate hammer curl on exercise ball",
-      "status": "needs-source",
-      "url": "",
-      "seconds": null
+      "status": "matched",
+      "url": "https://www.youtube.com/watch?v=R_exmHAJ8Uk",
+      "seconds": 24
     },
     {
       "exerciseId": "0388",
@@ -4886,9 +4886,9 @@
     {
       "exerciseId": "2805",
       "name": "dumbbell single leg deadlift with stepbox support",
-      "status": "needs-source",
-      "url": "",
-      "seconds": null
+      "status": "matched",
+      "url": "https://www.youtube.com/watch?v=CNBzyxypyAw",
+      "seconds": 21
     },
     {
       "exerciseId": "0410",
@@ -5362,9 +5362,9 @@
     {
       "exerciseId": "1416",
       "name": "exercise ball one leg prone lower body rotation",
-      "status": "needs-source",
-      "url": "",
-      "seconds": null
+      "status": "matched",
+      "url": "https://www.youtube.com/watch?v=rpXQo3oJeKw",
+      "seconds": 59
     },
     {
       "exerciseId": "1417",
@@ -5397,9 +5397,9 @@
     {
       "exerciseId": "1745",
       "name": "exercise ball seated triceps stretch",
-      "status": "needs-source",
-      "url": "",
-      "seconds": null
+      "status": "matched",
+      "url": "https://www.youtube.com/watch?v=AqsPqXtN9XE",
+      "seconds": 10
     },
     {
       "exerciseId": "1746",
@@ -7009,7 +7009,7 @@
       "name": "low glute bridge on floor",
       "status": "matched",
       "url": "https://www.youtube.com/watch?v=y5f-IZo5AZY",
-      "seconds": 40
+      "seconds": 35
     },
     {
       "exerciseId": "1352",
@@ -7091,9 +7091,9 @@
     {
       "exerciseId": "1303",
       "name": "medicine ball chest push from 3 point stance",
-      "status": "needs-source",
-      "url": "",
-      "seconds": null
+      "status": "matched",
+      "url": "https://www.youtube.com/watch?v=7XcOhXuo5Yg",
+      "seconds": 24
     },
     {
       "exerciseId": "1304",
@@ -7721,9 +7721,9 @@
     {
       "exerciseId": "2205",
       "name": "roller hip lat stretch",
-      "status": "needs-source",
-      "url": "",
-      "seconds": null
+      "status": "matched",
+      "url": "https://www.youtube.com/watch?v=cO00Rn9Kp1k",
+      "seconds": 52
     },
     {
       "exerciseId": "2202",
@@ -7742,9 +7742,9 @@
     {
       "exerciseId": "2203",
       "name": "roller seated shoulder flexor depresor retractor",
-      "status": "needs-source",
-      "url": "",
-      "seconds": null
+      "status": "matched",
+      "url": "https://www.youtube.com/watch?v=6NxiLQ5FpeI",
+      "seconds": 31
     },
     {
       "exerciseId": "2209",
@@ -7756,9 +7756,9 @@
     {
       "exerciseId": "2207",
       "name": "roller side lat stretch",
-      "status": "needs-source",
-      "url": "",
-      "seconds": null
+      "status": "matched",
+      "url": "https://www.youtube.com/watch?v=tkulKsxwXOg",
+      "seconds": 22
     },
     {
       "exerciseId": "0680",
@@ -8477,9 +8477,9 @@
     {
       "exerciseId": "0772",
       "name": "smith standing behind head military press",
-      "status": "needs-source",
-      "url": "",
-      "seconds": null
+      "status": "matched",
+      "url": "https://www.youtube.com/watch?v=jgoSdDPZqkM",
+      "seconds": 39
     },
     {
       "exerciseId": "0773",

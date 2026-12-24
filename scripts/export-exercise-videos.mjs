@@ -14,7 +14,7 @@ for(const e of data){
  const semanticVideo=semantic[e.id]?.status==='matched'?{...semantic[e.id].video,reviewedAlias:aliases[e.id]}:null;
  const candidates=[curated[e.id],semanticVideo,final[e.id]?.video,primary[e.id]?.video,second[e.id]?.video];
  const v=candidates.find(v=>v&&(v===curated[e.id]||v===semanticVideo||valid(e,v)));
- if(v)videos[e.id]={...v,start:v.start??0,end:v.playbackLimit===40?(v.start??0)+40:v.duration};
+ if(v){const start=v.start??0;videos[e.id]={...v,start,end:Math.min(start+60,v.end??(v.playbackLimit===40?start+40:v.duration))};}
  rows.push({exerciseId:e.id,name:e.name,status:videos[e.id]?'matched':'needs-source',url:videos[e.id]?`https://www.youtube.com/watch?v=${v.id}`:'',seconds:videos[e.id]?videos[e.id].end-videos[e.id].start:null});
 }
 fs.writeFileSync('public/exercise-videos.json',JSON.stringify(videos));
