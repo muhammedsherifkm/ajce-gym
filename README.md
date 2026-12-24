@@ -51,7 +51,7 @@ All 1,324 exercises remain searchable by their individual names. `public/workout
 
 ## Exercise-focused routes and videos
 
-The homepage and `/exercise/` show all 1,324 individual exercises. `/machines/` contains physical AJCE equipment. Existing machine URLs and `/workouts/` links remain supported.
+The homepage is the physical AJCE machine directory and uses the club logo in its hero. `/exercise/` shows all 1,324 individual exercises, with the count on the catalog page. `/machines/` remains an alias for the homepage. Existing machine URLs and `/workouts/` links remain supported.
 
 `public/exercise-videos.json` maps an exercise ID to its own short video, not to a broad family. The variation tabs update the GIF, video, credit, and selected exercise together. The dual fly station offers chest fly and reverse fly; the dedicated pec deck stays chest-only. Unidentified station cards use walkthrough photos.
 

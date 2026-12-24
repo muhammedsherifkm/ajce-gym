@@ -1,6 +1,6 @@
 import {brand,esc,mediaPanel,bindMedia} from './components.js';
 import {loadExerciseVideos} from './exerciseVideos.js';
-const nav=base=>`<header class="site-header">${brand(base)}<nav><a href="${base}exercise/">All workouts ↗</a><a href="${base}machines/#machines">Gym machines ↗</a></nav></header>`;
+const nav=base=>`<header class="site-header">${brand(base)}<nav><a href="${base}exercise/">All exercises ↗</a><a href="${base}#machines">Gym machines ↗</a></nav></header>`;
 const credit=`<p class="media-credit">GIFs © <a href="https://gymvisual.com/">Gym visual — https://gymvisual.com/</a> · Exercise data: <a href="https://github.com/hasaneyldrm/exercises-dataset">Exercises Dataset</a></p>`;
 async function load(base){const rs=await Promise.all([fetch(base+'workouts.json'),fetch(base+'workout-groups.json'),fetch(base+'workout-review-overrides.json')]);if(rs.some(r=>!r.ok))throw Error('Could not load workout data');const [workouts,groups,overrides]=await Promise.all(rs.map(r=>r.json()));return [workouts.map(e=>({...e,...overrides[e.id],originalName:e.name})),groups];}
 export async function renderLibrary(app,base){
