@@ -1,6 +1,6 @@
 # AJCE Gym machine guides
 
-A QR-ready guide for all 57 physical stations in the AJCE gym. Each station has a unique address, setup notes, common mistakes, and a downloadable SVG QR code. The 50 identified stations also have embedded, looping exercise demonstrations.
+A phone-first guide for all 57 physical stations in the AJCE gym. Each station has a unique address, setup notes, common mistakes, muscle information, and an exercise demonstration where the movement is identified.
 
 **Live site:** https://njansanjay.github.io/ajce-gym/
 
@@ -30,6 +30,8 @@ node scripts/export-qr-links.mjs
 - `src/data.js`: physical station inventory from the photo and video survey.
 - `src/catalog.js`: guide families and unique slugs.
 - `src/guides.js`: setup, motion, mistakes, and cues.
+- `src/muscles.js`: primary and supporting muscle labels for each machine family and movement variation.
+- `public/muscle-map.png`: original front/back fitness muscle visual with on-page markers.
 - `src/demoVideos.js`: verified YouTube demonstration matches by exercise family.
 - `VIDEO_SOURCES.md`: the demonstration titles, channels, and original links.
 - `src/motion.js`: identification graphic for stations awaiting confirmation.
@@ -39,13 +41,15 @@ Exercise videos are embedded from their original YouTube channels. The filmed eq
 
 ## Workout GIF library
 
-Browse all 1,324 named exercises at `/ajce-gym/workouts/`. The local `videos/` folder is matched against `data/exercises.json`. `WORKOUT_CATALOG.csv` lists names, equipment, target muscles, file paths and frame counts. `WORKOUT_ANALYSIS.json` contains counts and integrity results. Run `python scripts/analyze-workouts.py` to regenerate the catalog (requires Pillow).
+Browse all 1,324 named exercises at `/ajce-gym/exercise/`. The local `videos/` folder is matched against `data/exercises.json`. `WORKOUT_CATALOG.csv` lists names, equipment, target muscles, file paths and frame counts. `WORKOUT_ANALYSIS.json` contains counts and integrity results. Run `python scripts/analyze-workouts.py` to regenerate the catalog (requires Pillow).
 
 GIFs are shown at their original 180 × 180 resolution with Gym visual attribution. The owner confirmed permission to publish. The source dataset license and media notice are preserved in `data/`. Build copies the local GIFs into the public assets. Dataset names are original metadata, not a certification of every movement label. Machine matches were visually reviewed; generic variations are marked on the page.
 
 ## Current interface
 
-AJCE-GYM uses the supplied club logo in the header and browser icon. Machine display names omit colors; existing QR URLs remain valid. Machine cards use movement thumbnails; unidentified stations use walkthrough photographs. The movement panel shows a clean GIF next to an embedded reference video when a matching video is available. GIF attribution sits below the panel.
+AJCE-GYM uses the supplied club logo in the header and browser icon. Machine display names omit colors; existing station URLs remain valid for separately printed QR stickers. Machine cards use movement thumbnails; unidentified stations use walkthrough photographs. The movement panel shows a clean GIF next to an embedded reference video when a matching video is available. GIF attribution is in the site footer instead of beneath the GIF. Machine pages no longer display QR download or copy-link controls.
+
+Machine pages show primary and supporting muscles on an original front/back visual. The muscle terminology was checked against the supplied *Strength Training Anatomy, 2nd ed.* (arms, shoulders, chest, back, legs, buttocks, and abdomen chapters); no book illustration is republished. Shared stations update the muscle panel when the movement variation changes. Stations whose exercise identity is still unconfirmed show an identification notice instead of guessed muscle labels.
 
 All 1,324 exercises remain searchable by their individual names. `public/workout-groups.json` organizes them into 1,150 movement guides, with 141 groups containing variants. Grouping is conservative: equipment and movement stay the same while explicit one-arm, grip, and numbered variants can share a guide. Workout links select the requested variation, and related GIFs appear together for comparison. Each variation resolves its own GIF and video source. Current source coverage is recorded in VIDEO_COVERAGE.json.
 
@@ -53,7 +57,7 @@ All 1,324 exercises remain searchable by their individual names. `public/workout
 
 The homepage is the physical AJCE machine directory and uses the club logo in its hero. `/exercise/` shows all 1,324 individual exercises, with the count on the catalog page. `/machines/` remains an alias for the homepage. Existing machine URLs and `/workouts/` links remain supported.
 
-`public/exercise-videos.json` maps an exercise ID to its own short video, not to a broad family. The variation tabs update the GIF, video, credit, and selected exercise together. The dual fly station offers chest fly and reverse fly; the dedicated pec deck stays chest-only. Unidentified station cards use walkthrough photos.
+`public/exercise-videos.json` maps an exercise ID to its own short video, not to a broad family. The variation tabs update the GIF, video, muscle information, and selected exercise together. The dual fly station offers chest fly and reverse fly; the dedicated pec deck stays chest-only. Unidentified station cards use walkthrough photos.
 
 `VIDEO_COVERAGE.json` records matched and unresolved sources. The sourcing script checks YouTube titles and durations; those checks do not establish that every video was visually reviewed. Embedded playback is capped at 60 seconds; exact-title Shorts without native duration metadata use a 40-second window. Videos with obvious opposing-direction or body-position title conflicts are rejected. If no matching source has been found, the page shows the GIF without an empty video panel.
 
