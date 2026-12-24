@@ -1,0 +1,1530 @@
+{
+  "1709": {
+    "status": "no-short-exact-match",
+    "name": "partner assisted lying glute stretch",
+    "video": null,
+    "originalName": "assisted lying glutes stretch",
+    "reviewedAlias": "partner assisted lying glute stretch"
+  },
+  "2355": {
+    "status": "matched",
+    "name": "ab straps knee raise",
+    "video": {
+      "id": "BBe_F_3Mkuk",
+      "title": "hanging knee raises using ab straps",
+      "by": "The Restore Clinic",
+      "duration": 13,
+      "start": 0,
+      "end": 13,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "arm slingers hanging bent knee legs",
+    "reviewedAlias": "ab straps knee raise"
+  },
+  "1710": {
+    "status": "matched",
+    "name": "partner assisted piriformis stretch supine",
+    "video": {
+      "id": "CRb2y5DGvw0",
+      "title": "Partner Assisted Stretch - Piriformis Muscle - Supine",
+      "by": "Dr Donald A Ozello DC, NSCA-CPT",
+      "duration": 101,
+      "start": 30,
+      "end": 70,
+      "playbackLimit": 40,
+      "match": "exact-title-40-second-excerpt"
+    },
+    "originalName": "assisted lying gluteus and piriformis stretch",
+    "reviewedAlias": "partner assisted piriformis stretch supine"
+  },
+  "3214": {
+    "status": "no-short-exact-match",
+    "name": "standing arm circles toe touch stretch",
+    "video": null,
+    "originalName": "arms apart circular toe touch (male)",
+    "reviewedAlias": "standing arm circles toe touch stretch"
+  },
+  "1708": {
+    "status": "matched",
+    "name": "partner assisted lying calf stretch",
+    "video": {
+      "id": "yAHO5T3y0zg",
+      "title": "Supine Achilles/Calf (Eversion) - Partner Stretch",
+      "by": "Lehigh University Sports Medicine",
+      "duration": 56,
+      "start": 0,
+      "end": 56,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "assisted lying calves stretch",
+    "reviewedAlias": "partner assisted lying calf stretch"
+  },
+  "3204": {
+    "status": "no-short-exact-match",
+    "name": "overhead arms full sit up",
+    "video": null,
+    "originalName": "arms overhead full sit-up (male)",
+    "reviewedAlias": "overhead arms full sit up"
+  },
+  "1714": {
+    "status": "no-short-exact-match",
+    "name": "partner assisted prone quadriceps stretch",
+    "video": null,
+    "originalName": "assisted prone rectus femoris stretch",
+    "reviewedAlias": "partner assisted prone quadriceps stretch"
+  },
+  "1716": {
+    "status": "no-short-exact-match",
+    "name": "partner assisted seated chest stretch stability ball",
+    "video": null,
+    "originalName": "assisted seated pectoralis major stretch with stability ball",
+    "reviewedAlias": "partner assisted seated chest stretch stability ball"
+  },
+  "3117": {
+    "status": "no-short-exact-match",
+    "name": "resistance band seated close grip lat pulldown",
+    "video": null,
+    "originalName": "band fixed back close grip pulldown",
+    "reviewedAlias": "resistance band seated close grip lat pulldown"
+  },
+  "1712": {
+    "status": "no-short-exact-match",
+    "name": "partner assisted side lying adductor stretch",
+    "video": null,
+    "originalName": "assisted side lying adductor stretch",
+    "reviewedAlias": "partner assisted side lying adductor stretch"
+  },
+  "1002": {
+    "status": "matched",
+    "name": "resistance band lying leg raise",
+    "video": {
+      "id": "bnRjObeNhH4",
+      "title": "How to do lying leg raises with resistance band #abs #homeworkout #fitness #hit #youtube #shorts",
+      "by": "Hit & Fit Addicted",
+      "duration": 27,
+      "start": 0,
+      "end": 27,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "band lying straight leg raise",
+    "reviewedAlias": "resistance band lying leg raise"
+  },
+  "0988": {
+    "status": "no-short-exact-match",
+    "name": "single arm standing resistance band low row",
+    "video": null,
+    "originalName": "band one arm standing low row",
+    "reviewedAlias": "single arm standing resistance band low row"
+  },
+  "0987": {
+    "status": "no-short-exact-match",
+    "name": "single arm resistance band Bulgarian split squat",
+    "video": null,
+    "originalName": "band one arm single leg split squat",
+    "reviewedAlias": "single arm resistance band Bulgarian split squat"
+  },
+  "1000": {
+    "status": "no-short-exact-match",
+    "name": "resistance band single leg tibialis raise",
+    "video": null,
+    "originalName": "band single leg reverse calf raise",
+    "reviewedAlias": "resistance band single leg tibialis raise"
+  },
+  "0992": {
+    "status": "no-short-exact-match",
+    "name": "resistance band sit up chest press",
+    "video": null,
+    "originalName": "band push sit-up",
+    "reviewedAlias": "resistance band sit up chest press"
+  },
+  "2799": {
+    "status": "no-short-exact-match",
+    "name": "barbell overhead seated alternating leg raise",
+    "video": null,
+    "originalName": "barbell sitted alternate leg raise",
+    "reviewedAlias": "barbell overhead seated alternating leg raise"
+  },
+  "1369": {
+    "status": "matched",
+    "name": "standing resistance band calf raise",
+    "video": {
+      "id": "LdoYFJU6Bws",
+      "title": "Standing Calf Raise Resistance Band - Proper Form & Technique [4K]",
+      "by": "Steev",
+      "duration": 22,
+      "start": 0,
+      "end": 22,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "band two legs calf raise - (band under both legs) v. 2",
+    "reviewedAlias": "standing resistance band calf raise"
+  },
+  "3562": {
+    "status": "matched",
+    "name": "barbell feet elevated glute bridge",
+    "video": {
+      "id": "N7hhxhqtu7Q",
+      "title": "Feet Elevated Barbell Glute Bridge",
+      "by": "Functional Bodybuilding",
+      "duration": 17,
+      "start": 0,
+      "end": 17,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "barbell glute bridge two legs on bench (male)",
+    "reviewedAlias": "barbell feet elevated glute bridge"
+  },
+  "1007": {
+    "status": "no-short-exact-match",
+    "name": "resistance band standing oblique crunch",
+    "video": null,
+    "originalName": "band standing twisting crunch",
+    "reviewedAlias": "resistance band standing oblique crunch"
+  },
+  "1012": {
+    "status": "matched",
+    "name": "resistance band rotation overhead press",
+    "video": {
+      "id": "1cliolqC9bQ",
+      "title": "Resistance Band External Rotation to Overhead Press @90 | WellFit",
+      "by": "Well Fit",
+      "duration": 12,
+      "start": 0,
+      "end": 12,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "band twisting overhead press",
+    "reviewedAlias": "resistance band rotation overhead press"
+  },
+  "1718": {
+    "status": "no-short-exact-match",
+    "name": "seated barbell overhead triceps extension close grip",
+    "video": null,
+    "originalName": "barbell seated close grip behind neck triceps extension",
+    "reviewedAlias": "seated barbell overhead triceps extension close grip"
+  },
+  "2800": {
+    "status": "no-short-exact-match",
+    "name": "barbell overhead seated alternating leg raise",
+    "video": null,
+    "originalName": "barbell sitted alternate leg raise (female)",
+    "reviewedAlias": "barbell overhead seated alternating leg raise"
+  },
+  "2798": {
+    "status": "no-short-exact-match",
+    "name": "barbell jump squat reverse lunge step up",
+    "video": null,
+    "originalName": "barbell squat jump step rear lunge",
+    "reviewedAlias": "barbell jump squat reverse lunge step up"
+  },
+  "0111": {
+    "status": "no-short-exact-match",
+    "name": "barbell rocking calf raise",
+    "video": null,
+    "originalName": "barbell standing rocking leg calf raise",
+    "reviewedAlias": "barbell rocking calf raise"
+  },
+  "3167": {
+    "status": "no-short-exact-match",
+    "name": "bodyweight squat row towel",
+    "video": null,
+    "originalName": "bodyweight squatting row (with towel)",
+    "reviewedAlias": "bodyweight squat row towel"
+  },
+  "3544": {
+    "status": "matched",
+    "name": "elevated side plank on bench",
+    "video": {
+      "id": "coCx9dBOGdw",
+      "title": "Side Plank (Elevated On A Bench)",
+      "by": "Iryna Brown",
+      "duration": 66,
+      "start": 13,
+      "end": 53,
+      "playbackLimit": 40,
+      "match": "exact-title-40-second-excerpt"
+    },
+    "originalName": "bodyweight incline side plank",
+    "reviewedAlias": "elevated side plank on bench"
+  },
+  "3161": {
+    "status": "no-short-exact-match",
+    "name": "standing single arm towel row",
+    "video": null,
+    "originalName": "bodyweight standing one arm row (with towel)",
+    "reviewedAlias": "standing single arm towel row"
+  },
+  "3162": {
+    "status": "no-short-exact-match",
+    "name": "standing single arm bodyweight row",
+    "video": null,
+    "originalName": "bodyweight standing one arm row",
+    "reviewedAlias": "standing single arm bodyweight row"
+  },
+  "3168": {
+    "status": "no-short-exact-match",
+    "name": "bodyweight squat row stall bars",
+    "video": null,
+    "originalName": "bodyweight squatting row",
+    "reviewedAlias": "bodyweight squat row stall bars"
+  },
+  "3166": {
+    "status": "no-short-exact-match",
+    "name": "standing bodyweight row stall bars",
+    "video": null,
+    "originalName": "bodyweight standing row",
+    "reviewedAlias": "standing bodyweight row stall bars"
+  },
+  "3165": {
+    "status": "no-short-exact-match",
+    "name": "standing towel bodyweight row",
+    "video": null,
+    "originalName": "bodyweight standing row (with towel)",
+    "reviewedAlias": "standing towel bodyweight row"
+  },
+  "0184": {
+    "status": "matched",
+    "name": "lying cable rope pullover",
+    "video": {
+      "id": "H8loMHtlnHY",
+      "title": "How To Do A LYING CABLE ROPE PULLOVER | Exercise Demonstration Video and Guide",
+      "by": "Live Lean TV Daily Exercises",
+      "duration": 44,
+      "start": 0,
+      "end": 44,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "cable lying extension pullover (with rope attachment)",
+    "reviewedAlias": "lying cable rope pullover"
+  },
+  "1374": {
+    "status": "matched",
+    "name": "box drop single leg landing",
+    "video": {
+      "id": "mzBkvPUl8Hk",
+      "title": "Single Leg Box Jump to Single Leg Drop Landing",
+      "by": "SHIFT Movement Science and Gymnastics Education",
+      "duration": 6,
+      "start": 0,
+      "end": 6,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "box jump down with one leg stabilization",
+    "reviewedAlias": "box drop single leg landing"
+  },
+  "1263": {
+    "status": "matched",
+    "name": "single arm cable fly stability ball",
+    "video": {
+      "id": "wpHtpSJ9NBs",
+      "title": "Single Arm Cable Cross Chest Fly on Swiss Ball",
+      "by": "fitlopedia",
+      "duration": 34,
+      "start": 0,
+      "end": 34,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "cable one arm fly on exercise ball",
+    "reviewedAlias": "single arm cable fly stability ball"
+  },
+  "0154": {
+    "status": "matched",
+    "name": "bent over cable reverse fly",
+    "video": {
+      "id": "SszEC401WQs",
+      "title": "Cable Bent Over Reverse Fly",
+      "by": "ChaseFit",
+      "duration": 32,
+      "start": 0,
+      "end": 32,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "cable cross-over revers fly",
+    "reviewedAlias": "bent over cable reverse fly"
+  },
+  "1267": {
+    "status": "no-short-exact-match",
+    "name": "single arm cable chest press stability ball",
+    "video": null,
+    "originalName": "cable one arm press on exercise ball",
+    "reviewedAlias": "single arm cable chest press stability ball"
+  },
+  "1264": {
+    "status": "no-short-exact-match",
+    "name": "single arm incline cable fly stability ball",
+    "video": null,
+    "originalName": "cable one arm incline fly on exercise ball",
+    "reviewedAlias": "single arm incline cable fly stability ball"
+  },
+  "1266": {
+    "status": "no-short-exact-match",
+    "name": "single arm incline cable press stability ball",
+    "video": null,
+    "originalName": "cable one arm incline press on exercise ball",
+    "reviewedAlias": "single arm incline cable press stability ball"
+  },
+  "1635": {
+    "status": "no-short-exact-match",
+    "name": "single arm reverse cable preacher curl",
+    "video": null,
+    "originalName": "cable one arm reverse preacher curl",
+    "reviewedAlias": "single arm reverse cable preacher curl"
+  },
+  "0203": {
+    "status": "matched",
+    "name": "cable rope rear delt row",
+    "video": {
+      "id": "QPzdXm3osCk",
+      "title": "How To Do Cable Rope Rear Delt Rows | Exercise Demo",
+      "by": "OriGym",
+      "duration": 53,
+      "start": 0,
+      "end": 53,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "cable rear delt row (with rope)",
+    "reviewedAlias": "cable rope rear delt row"
+  },
+  "1638": {
+    "status": "matched",
+    "name": "lat pulldown biceps curl",
+    "video": {
+      "id": "i2Q6SBeQMuI",
+      "title": "Stop Turning the Lat Pulldown Into a Bicep Curl",
+      "by": "Form & Fiber",
+      "duration": 51,
+      "start": 0,
+      "end": 51,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "cable pulldown bicep curl",
+    "reviewedAlias": "lat pulldown biceps curl"
+  },
+  "1637": {
+    "status": "no-short-exact-match",
+    "name": "stability ball high cable biceps curl",
+    "video": null,
+    "originalName": "cable overhead curl on exercise ball",
+    "reviewedAlias": "stability ball high cable biceps curl"
+  },
+  "0194": {
+    "status": "matched",
+    "name": "overhead cable rope triceps extension",
+    "video": {
+      "id": "l4i7iDLiMXs",
+      "title": "Rope Overhead Tricep Extension \u2014 (FORM & TUTORIAL)",
+      "by": "Fit Father Project - Fitness For Busy Fathers",
+      "duration": 154,
+      "start": 57,
+      "end": 97,
+      "playbackLimit": 40,
+      "match": "exact-title-40-second-excerpt"
+    },
+    "originalName": "cable overhead triceps extension (rope attachment)",
+    "reviewedAlias": "overhead cable rope triceps extension"
+  },
+  "1727": {
+    "status": "no-short-exact-match",
+    "name": "single arm underhand overhead cable triceps extension",
+    "video": null,
+    "originalName": "cable standing reverse grip one arm overhead tricep extension",
+    "reviewedAlias": "single arm underhand overhead cable triceps extension"
+  },
+  "2406": {
+    "status": "no-short-exact-match",
+    "name": "reverse grip triceps pushdown arm blaster",
+    "video": null,
+    "originalName": "cable reverse grip triceps pushdown (sz-bar) (with arm blaster)",
+    "reviewedAlias": "reverse grip triceps pushdown arm blaster"
+  },
+  "0221": {
+    "status": "matched",
+    "name": "bosu cable oblique crunch",
+    "video": {
+      "id": "k39BACn9NO0",
+      "title": "Core-Cable Resisted Bosu Oblique Crunch",
+      "by": "True Living Fitness LLC",
+      "duration": 70,
+      "start": 15,
+      "end": 55,
+      "playbackLimit": 40,
+      "match": "exact-title-40-second-excerpt"
+    },
+    "originalName": "cable side bend crunch (bosu ball)",
+    "reviewedAlias": "bosu cable oblique crunch"
+  },
+  "2405": {
+    "status": "matched",
+    "name": "v bar triceps pushdown arm blaster",
+    "video": {
+      "id": "T2d1myFPRcE",
+      "title": "Cable Triceps Pushdown (V-Bar) (With Arm Blaster)",
+      "by": "LongFitness",
+      "duration": 20,
+      "start": 0,
+      "end": 20,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "cable triceps pushdown (v-bar) (with arm blaster)",
+    "reviewedAlias": "v bar triceps pushdown arm blaster"
+  },
+  "2403": {
+    "status": "no-short-exact-match",
+    "name": "alternating dumbbell curl arm blaster",
+    "video": null,
+    "originalName": "dumbbell alternate biceps curl (with arm blaster)",
+    "reviewedAlias": "alternating dumbbell curl arm blaster"
+  },
+  "1650": {
+    "status": "no-short-exact-match",
+    "name": "alternating dumbbell curl seated stability ball",
+    "video": null,
+    "originalName": "dumbbell alternating seated bicep curl on exercise ball",
+    "reviewedAlias": "alternating dumbbell curl seated stability ball"
+  },
+  "0272": {
+    "status": "matched",
+    "name": "stability ball crunch arms overhead",
+    "video": {
+      "id": "Uq9KkMmMc1A",
+      "title": "Abdominal na Bola Su\u00ed\u00e7a com Bra\u00e7os Estendidos Atr\u00e1s | Stability Ball Crunch with Arms Overhead",
+      "by": "Mari Mancini Trainer",
+      "duration": 20,
+      "start": 0,
+      "end": 20,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "crunch (on stability ball, arms straight)",
+    "reviewedAlias": "stability ball crunch arms overhead"
+  },
+  "1649": {
+    "status": "no-short-exact-match",
+    "name": "alternating dumbbell curl stability ball one leg",
+    "video": null,
+    "originalName": "dumbbell alternating bicep curl with leg raised on exercise ball",
+    "reviewedAlias": "alternating dumbbell curl stability ball one leg"
+  },
+  "1651": {
+    "status": "no-short-exact-match",
+    "name": "dumbbell lunge bowling curl",
+    "video": null,
+    "originalName": "dumbbell bicep curl lunge with bowling motion",
+    "reviewedAlias": "dumbbell lunge bowling curl"
+  },
+  "1652": {
+    "status": "no-short-exact-match",
+    "name": "stability ball dumbbell curl one leg",
+    "video": null,
+    "originalName": "dumbbell bicep curl on exercise ball with leg raised",
+    "reviewedAlias": "stability ball dumbbell curl one leg"
+  },
+  "1654": {
+    "status": "matched",
+    "name": "standing dumbbell reverse curl",
+    "video": {
+      "id": "DrT8iG3G8uk",
+      "title": "How To: Standing Dumbbell Reverse Curl",
+      "by": "Live Lean TV Daily Exercises",
+      "duration": 48,
+      "start": 0,
+      "end": 48,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "dumbbell biceps curl reverse",
+    "reviewedAlias": "standing dumbbell reverse curl"
+  },
+  "1653": {
+    "status": "matched",
+    "name": "single leg balance dumbbell curl",
+    "video": {
+      "id": "sHy2j5EyLA4",
+      "title": "Dumbbell Bicep Curl with Single Leg Balance Standard",
+      "by": "Sam Stocks",
+      "duration": 16,
+      "start": 0,
+      "end": 16,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "dumbbell bicep curl with stork stance",
+    "reviewedAlias": "single leg balance dumbbell curl"
+  },
+  "1659": {
+    "status": "matched",
+    "name": "seated stability ball hammer curl",
+    "video": {
+      "id": "Nx8YXs_1JDI",
+      "title": "Seated Stability Ball Hammer Curls",
+      "by": "UNBROKEN FITNESS SOLUTIONS",
+      "duration": 40,
+      "start": 0,
+      "end": 40,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "dumbbell hammer curl on exercise ball",
+    "reviewedAlias": "seated stability ball hammer curl"
+  },
+  "1656": {
+    "status": "no-short-exact-match",
+    "name": "bosu v sit dumbbell biceps curl",
+    "video": null,
+    "originalName": "dumbbell biceps curl v sit on bosu ball",
+    "reviewedAlias": "bosu v sit dumbbell biceps curl"
+  },
+  "1618": {
+    "status": "no-short-exact-match",
+    "name": "incline stability ball neutral grip dumbbell press",
+    "video": null,
+    "originalName": "dumbbell incline hammer press on exercise ball",
+    "reviewedAlias": "incline stability ball neutral grip dumbbell press"
+  },
+  "1280": {
+    "status": "no-short-exact-match",
+    "name": "single arm incline dumbbell fly stability ball",
+    "video": null,
+    "originalName": "dumbbell incline one arm fly on exercise ball",
+    "reviewedAlias": "single arm incline dumbbell fly stability ball"
+  },
+  "1660": {
+    "status": "matched",
+    "name": "kneeling stability ball preacher curl",
+    "video": {
+      "id": "PCxsxBPPT6I",
+      "title": "Kneeling Preacher Curl- DB / Stability Ball",
+      "by": "FSP Admin",
+      "duration": 8,
+      "start": 0,
+      "end": 8,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "dumbbell kneeling bicep curl exercise ball",
+    "reviewedAlias": "kneeling stability ball preacher curl"
+  },
+  "1620": {
+    "status": "no-short-exact-match",
+    "name": "single arm incline neutral grip dumbbell press stability ball",
+    "video": null,
+    "originalName": "dumbbell incline one arm hammer press on exercise ball",
+    "reviewedAlias": "single arm incline neutral grip dumbbell press stability ball"
+  },
+  "0341": {
+    "status": "matched",
+    "name": "side lying dumbbell rear delt raise",
+    "video": {
+      "id": "K015HPYfKXE",
+      "title": "Side Lying Rear Delt Dumbbell Raise",
+      "by": "Andrew Heming",
+      "duration": 51,
+      "start": 0,
+      "end": 51,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "dumbbell lying one arm deltoid rear",
+    "reviewedAlias": "side lying dumbbell rear delt raise"
+  },
+  "1661": {
+    "status": "matched",
+    "name": "supine dumbbell biceps curl",
+    "video": {
+      "id": "okwUqL1kbEA",
+      "title": "Lying Dumbbell Curls Exercise Tutorial | Build Your Biceps To Their Peak",
+      "by": "Buff Dudes Workouts",
+      "duration": 106,
+      "start": 33,
+      "end": 73,
+      "playbackLimit": 40,
+      "match": "exact-title-40-second-excerpt"
+    },
+    "originalName": "dumbbell lying supine biceps curl",
+    "reviewedAlias": "supine dumbbell biceps curl"
+  },
+  "1288": {
+    "status": "matched",
+    "name": "single arm dumbbell fly stability ball",
+    "video": {
+      "id": "h2j8uNyGnzw",
+      "title": "How to Do a Dumbbell Stability Ball Single-Arm Chest Fly",
+      "by": "Peak Functional",
+      "duration": 26,
+      "start": 0,
+      "end": 26,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "dumbbell one arm fly on exercise ball",
+    "reviewedAlias": "single arm dumbbell fly stability ball"
+  },
+  "1662": {
+    "status": "no-short-exact-match",
+    "name": "lying wide dumbbell curl",
+    "video": null,
+    "originalName": "dumbbell lying wide curl",
+    "reviewedAlias": "lying wide dumbbell curl"
+  },
+  "0353": {
+    "status": "matched",
+    "name": "stability ball concentration curl",
+    "video": {
+      "id": "jMxBEb2RKPM",
+      "title": "Dumbbell Swiss Ball Concentration Curl",
+      "by": "Daily Workout Builder",
+      "duration": 42,
+      "start": 0,
+      "end": 42,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "dumbbell one arm concentration curl (on stability ball)",
+    "reviewedAlias": "stability ball concentration curl"
+  },
+  "1287": {
+    "status": "matched",
+    "name": "single arm decline dumbbell bench press",
+    "video": {
+      "id": "BCGvK4gfTMM",
+      "title": "Tutorial | Decline Bench One Arm Dumbbell Press",
+      "by": "Get Right Results",
+      "duration": 36,
+      "start": 0,
+      "end": 36,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "dumbbell one arm decline chest press",
+    "reviewedAlias": "single arm decline dumbbell bench press"
+  },
+  "1736": {
+    "status": "no-short-exact-match",
+    "name": "single arm lying dumbbell triceps extension stability ball",
+    "video": null,
+    "originalName": "dumbbell one arm french press on exercise ball",
+    "reviewedAlias": "single arm lying dumbbell triceps extension stability ball"
+  },
+  "1621": {
+    "status": "no-short-exact-match",
+    "name": "single arm neutral grip dumbbell chest press stability ball",
+    "video": null,
+    "originalName": "dumbbell one arm hammer press on exercise ball",
+    "reviewedAlias": "single arm neutral grip dumbbell chest press stability ball"
+  },
+  "0356": {
+    "status": "no-short-exact-match",
+    "name": "supported single arm dumbbell lateral raise",
+    "video": null,
+    "originalName": "dumbbell one arm lateral raise with support",
+    "reviewedAlias": "supported single arm dumbbell lateral raise"
+  },
+  "0359": {
+    "status": "matched",
+    "name": "bench supported single arm dumbbell reverse fly",
+    "video": {
+      "id": "3aY2NhUDJbg",
+      "title": "Single Arm DB Bench Supported Reverse Fly",
+      "by": "Theory of Motion Exercise Library",
+      "duration": 16,
+      "start": 0,
+      "end": 16,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "dumbbell one arm reverse fly (with support)",
+    "reviewedAlias": "bench supported single arm dumbbell reverse fly"
+  },
+  "0368": {
+    "status": "matched",
+    "name": "dumbbell reverse wrist curl over bench",
+    "video": {
+      "id": "sQjThDr8FcM",
+      "title": "Reverse dumbbell wrist curl over bench",
+      "by": "WeightTrainingCom",
+      "duration": 36,
+      "start": 0,
+      "end": 36,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "dumbbell over bench revers wrist curl",
+    "reviewedAlias": "dumbbell reverse wrist curl over bench"
+  },
+  "1330": {
+    "status": "no-short-exact-match",
+    "name": "single arm underhand chest supported dumbbell row",
+    "video": null,
+    "originalName": "dumbbell reverse grip incline bench one arm row",
+    "reviewedAlias": "single arm underhand chest supported dumbbell row"
+  },
+  "0367": {
+    "status": "no-short-exact-match",
+    "name": "single arm dumbbell wrist curl over bench",
+    "video": null,
+    "originalName": "dumbbell over bench one arm wrist curl",
+    "reviewedAlias": "single arm dumbbell wrist curl over bench"
+  },
+  "1668": {
+    "status": "no-short-exact-match",
+    "name": "single arm seated stability ball biceps curl",
+    "video": null,
+    "originalName": "dumbbell one arm seated bicep curl on exercise ball",
+    "reviewedAlias": "single arm seated stability ball biceps curl"
+  },
+  "0380": {
+    "status": "matched",
+    "name": "bent over dumbbell rear delt fly",
+    "video": {
+      "id": "lFJBHzGIKIE",
+      "title": "DB Bent Over Rear Delt Fly",
+      "by": "Functional AF",
+      "duration": 31,
+      "start": 0,
+      "end": 31,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "dumbbell rear lateral raise",
+    "reviewedAlias": "bent over dumbbell rear delt fly"
+  },
+  "1730": {
+    "status": "no-short-exact-match",
+    "name": "seated bent over alternating dumbbell triceps kickback",
+    "video": null,
+    "originalName": "dumbbell seated bent over alternate kickback",
+    "reviewedAlias": "seated bent over alternating dumbbell triceps kickback"
+  },
+  "1676": {
+    "status": "no-short-exact-match",
+    "name": "alternating seated stability ball hammer curl",
+    "video": null,
+    "originalName": "dumbbell seated alternate hammer curl on exercise ball",
+    "reviewedAlias": "alternating seated stability ball hammer curl"
+  },
+  "1331": {
+    "status": "no-short-exact-match",
+    "name": "underhand chest supported dumbbell row",
+    "video": null,
+    "originalName": "dumbbell reverse grip incline bench two arm row",
+    "reviewedAlias": "underhand chest supported dumbbell row"
+  },
+  "1381": {
+    "status": "matched",
+    "name": "single leg seated dumbbell calf raise",
+    "video": {
+      "id": "_3l43m-1Gew",
+      "title": "Single Leg Dumbbell Seated Calf Raises",
+      "by": "My PT Hub",
+      "duration": 14,
+      "start": 0,
+      "end": 14,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "dumbbell seated one leg calf raise - palm up",
+    "reviewedAlias": "single leg seated dumbbell calf raise"
+  },
+  "0399": {
+    "status": "no-short-exact-match",
+    "name": "seated dumbbell forearm pronation supination",
+    "video": null,
+    "originalName": "dumbbell seated one arm rotate",
+    "reviewedAlias": "seated dumbbell forearm pronation supination"
+  },
+  "0403": {
+    "status": "matched",
+    "name": "reverse grip concentration curl",
+    "video": {
+      "id": "UgOQhdk4Kic",
+      "title": "Dumbbell Reverse Grip Concentration Curl",
+      "by": "RYSE",
+      "duration": 7,
+      "start": 0,
+      "end": 7,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "dumbbell seated revers grip concentration curl",
+    "reviewedAlias": "reverse grip concentration curl"
+  },
+  "0390": {
+    "status": "matched",
+    "name": "seated stability ball dumbbell biceps curl",
+    "video": {
+      "id": "RqhcERKcloU",
+      "title": "Seated swiss ball dumbbell bicep curl",
+      "by": "Mbappe.",
+      "duration": 15,
+      "start": 0,
+      "end": 15,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "dumbbell seated biceps curl (on stability ball)",
+    "reviewedAlias": "seated stability ball dumbbell biceps curl"
+  },
+  "1679": {
+    "status": "no-short-exact-match",
+    "name": "single arm seated stability ball curl one leg",
+    "video": null,
+    "originalName": "dumbbell seated one arm bicep curl on exercise ball with leg raised",
+    "reviewedAlias": "single arm seated stability ball curl one leg"
+  },
+  "0416": {
+    "status": "matched",
+    "name": "standing dumbbell biceps curl",
+    "video": {
+      "id": "6DeLZ6cbgWQ",
+      "title": "How to Perform Standing Dumbbell Bicep Curls",
+      "by": "Chris McCarthy",
+      "duration": 28,
+      "start": 0,
+      "end": 28,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "dumbbell standing biceps curl",
+    "reviewedAlias": "standing dumbbell biceps curl"
+  },
+  "1739": {
+    "status": "no-short-exact-match",
+    "name": "standing alternating triceps kickback",
+    "video": null,
+    "originalName": "dumbbell standing alternating tricep kickback",
+    "reviewedAlias": "standing alternating triceps kickback"
+  },
+  "3560": {
+    "status": "matched",
+    "name": "alternating dumbbell hammer curl to press",
+    "video": {
+      "id": "dmkWbe43ttg",
+      "title": "Alternating Dumbbell Hammer Curl and Press",
+      "by": "Functional Bodybuilding",
+      "duration": 23,
+      "start": 0,
+      "end": 23,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "dumbbell standing alternate hammer curl and press",
+    "reviewedAlias": "alternating dumbbell hammer curl to press"
+  },
+  "0425": {
+    "status": "no-short-exact-match",
+    "name": "single arm standing dumbbell reverse curl",
+    "video": null,
+    "originalName": "dumbbell standing one arm reverse curl",
+    "reviewedAlias": "single arm standing dumbbell reverse curl"
+  },
+  "2293": {
+    "status": "no-short-exact-match",
+    "name": "standing dumbbell zottman preacher curl",
+    "video": null,
+    "originalName": "dumbbell standing zottman preacher curl",
+    "reviewedAlias": "standing dumbbell zottman preacher curl"
+  },
+  "1738": {
+    "status": "no-short-exact-match",
+    "name": "single arm seated reverse grip dumbbell overhead triceps extension",
+    "video": null,
+    "originalName": "dumbbell seated reverse grip one arm overhead tricep extension",
+    "reviewedAlias": "single arm seated reverse grip dumbbell overhead triceps extension"
+  },
+  "2805": {
+    "status": "no-short-exact-match",
+    "name": "supported single leg dumbbell deadlift on step",
+    "video": null,
+    "originalName": "dumbbell single leg deadlift with stepbox support",
+    "reviewedAlias": "supported single leg dumbbell deadlift on step"
+  },
+  "1742": {
+    "status": "no-short-exact-match",
+    "name": "single leg balance dumbbell triceps kickback",
+    "video": null,
+    "originalName": "dumbbell tricep kickback with stork stance",
+    "reviewedAlias": "single leg balance dumbbell triceps kickback"
+  },
+  "1333": {
+    "status": "no-short-exact-match",
+    "name": "stability ball back extension arms overhead",
+    "video": null,
+    "originalName": "exercise ball back extension with arms extended",
+    "reviewedAlias": "stability ball back extension arms overhead"
+  },
+  "1416": {
+    "status": "no-short-exact-match",
+    "name": "stability ball prone single leg hip rotation",
+    "video": null,
+    "originalName": "exercise ball one leg prone lower body rotation",
+    "reviewedAlias": "stability ball prone single leg hip rotation"
+  },
+  "3241": {
+    "status": "no-short-exact-match",
+    "name": "wall stability ball calf raise tennis ball ankles",
+    "video": null,
+    "originalName": "exercise ball on the wall calf raise (tennis ball between ankles)",
+    "reviewedAlias": "wall stability ball calf raise tennis ball ankles"
+  },
+  "1765": {
+    "status": "matched",
+    "name": "dumbbell upright row",
+    "video": {
+      "id": "29-4QWdqd-g",
+      "title": "Dumbbell Upright Row Variations (KNOW THE DIFFERENCE!)",
+      "by": "Andrew Kwong (DeltaBolic)",
+      "duration": 17,
+      "start": 0,
+      "end": 17,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "dumbbell upright row (back pov)",
+    "reviewedAlias": "dumbbell upright row"
+  },
+  "1745": {
+    "status": "no-short-exact-match",
+    "name": "seated stability ball overhead triceps stretch",
+    "video": null,
+    "originalName": "exercise ball seated triceps stretch",
+    "reviewedAlias": "seated stability ball overhead triceps stretch"
+  },
+  "3240": {
+    "status": "no-short-exact-match",
+    "name": "wall stability ball calf raise tennis ball knees",
+    "video": null,
+    "originalName": "exercise ball on the wall calf raise (tennis ball between knees)",
+    "reviewedAlias": "wall stability ball calf raise tennis ball knees"
+  },
+  "1341": {
+    "status": "no-short-exact-match",
+    "name": "stability ball pyramid lower back stretch",
+    "video": null,
+    "originalName": "exercise ball lower back stretch (pyramid)",
+    "reviewedAlias": "stability ball pyramid lower back stretch"
+  },
+  "1747": {
+    "status": "no-short-exact-match",
+    "name": "seated stability ball ez bar overhead triceps extension",
+    "video": null,
+    "originalName": "ez bar french press on exercise ball",
+    "reviewedAlias": "seated stability ball ez bar overhead triceps extension"
+  },
+  "0448": {
+    "status": "matched",
+    "name": "decline ez bar skull crusher",
+    "video": {
+      "id": "zs1EP-ZNUKc",
+      "title": "Decline EZ bar skull crusher",
+      "by": "Mike Campbell Man Coach",
+      "duration": 39,
+      "start": 0,
+      "end": 39,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "ez barbell decline close grip face press",
+    "reviewedAlias": "decline ez bar skull crusher"
+  },
+  "2404": {
+    "status": "matched",
+    "name": "ez bar curl arm blaster",
+    "video": {
+      "id": "aebvDzVHSd8",
+      "title": "Biceps curls ez bar with arm blaster #gym #bodybuilding #viral",
+      "by": "Jacob Black",
+      "duration": 42,
+      "start": 0,
+      "end": 42,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "ez-bar biceps curl (with arm blaster)",
+    "reviewedAlias": "ez bar curl arm blaster"
+  },
+  "3523": {
+    "status": "matched",
+    "name": "feet elevated glute bridge",
+    "video": {
+      "id": "hlth_Of9LEc",
+      "title": "Feet Elevated Glute Bridge",
+      "by": "Inner Strength",
+      "duration": 46,
+      "start": 0,
+      "end": 46,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "glute bridge two legs on bench (male)",
+    "reviewedAlias": "feet elevated glute bridge"
+  },
+  "0471": {
+    "status": "matched",
+    "name": "handstand push up",
+    "video": {
+      "id": "gSjHRuRQ4hk",
+      "title": "Handstand Push Up Tutorial #calisthenics #workout",
+      "by": "Vitaly Pavlenko",
+      "duration": 16,
+      "start": 0,
+      "end": 16,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "handstand push-up",
+    "reviewedAlias": "handstand push up"
+  },
+  "3218": {
+    "status": "no-short-exact-match",
+    "name": "standing clasped hands circular toe touch",
+    "video": null,
+    "originalName": "hands clasped circular toe touch (male)",
+    "reviewedAlias": "standing clasped hands circular toe touch"
+  },
+  "3215": {
+    "status": "no-short-exact-match",
+    "name": "standing reverse clasped hands circular toe touch",
+    "video": null,
+    "originalName": "hands reversed clasped circular toe touch (male)",
+    "reviewedAlias": "standing reverse clasped hands circular toe touch"
+  },
+  "3302": {
+    "status": "matched",
+    "name": "handstand",
+    "video": {
+      "id": "K0JJ0votyQw",
+      "title": "Handstands are easier, says the handstand queen \ud83e\udd23\ud83e\udd37\u200d\u2640\ufe0f",
+      "by": "Cadel and Mia",
+      "duration": 13,
+      "start": 0,
+      "end": 13,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "handstand",
+    "reviewedAlias": "handstand"
+  },
+  "0488": {
+    "status": "no-short-exact-match",
+    "name": "prone back extension on flat bench",
+    "video": null,
+    "originalName": "hyperextension (on bench)",
+    "reviewedAlias": "prone back extension on flat bench"
+  },
+  "0496": {
+    "status": "no-short-exact-match",
+    "name": "bench supported nordic hamstring curl",
+    "video": null,
+    "originalName": "inverse leg curl (bench support)",
+    "reviewedAlias": "bench supported nordic hamstring curl"
+  },
+  "0476": {
+    "status": "matched",
+    "name": "hanging twisting leg raise",
+    "video": {
+      "id": "T-XN-RpGMEw",
+      "title": "Twisting Hanging Leg Raise",
+      "by": "Uplift Fitness",
+      "duration": 30,
+      "start": 0,
+      "end": 30,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "hanging straight twisting leg hip raise",
+    "reviewedAlias": "hanging twisting leg raise"
+  },
+  "0543": {
+    "status": "matched",
+    "name": "alternating kettlebell press",
+    "video": {
+      "id": "bzLjwlzMO_E",
+      "title": "How to - Alternating Kettlebell Press",
+      "by": "U.S. Forces Fitness",
+      "duration": 40,
+      "start": 0,
+      "end": 40,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "kettlebell pirate supper legs",
+    "reviewedAlias": "alternating kettlebell press"
+  },
+  "3195": {
+    "status": "no-short-exact-match",
+    "name": "lying leg curl two legs up one leg down",
+    "video": null,
+    "originalName": "lever lying two-one leg curl",
+    "reviewedAlias": "lying leg curl two legs up one leg down"
+  },
+  "1351": {
+    "status": "matched",
+    "name": "reverse grip t bar row",
+    "video": {
+      "id": "ggnzOs_qfKM",
+      "title": "T-Bar Row (Reverse Grip)",
+      "by": "Tranzit Fitness ",
+      "duration": 48,
+      "start": 0,
+      "end": 48,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "lever t-bar reverse grip row",
+    "reviewedAlias": "reverse grip t bar row"
+  },
+  "0590": {
+    "status": "matched",
+    "name": "single arm landmine press",
+    "video": {
+      "id": "uLqdxdcb1Yo",
+      "title": "One arm landmine press",
+      "by": "Wilmington Performance Lab",
+      "duration": 38,
+      "start": 0,
+      "end": 38,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "lever one arm shoulder press",
+    "reviewedAlias": "single arm landmine press"
+  },
+  "3759": {
+    "status": "matched",
+    "name": "seated cable good morning",
+    "video": {
+      "id": "C0ft4eR3XBU",
+      "title": "Seated Cable Good Morning",
+      "by": "Sarah",
+      "duration": 10,
+      "start": 0,
+      "end": 10,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "lever seated good morning",
+    "reviewedAlias": "seated cable good morning"
+  },
+  "1312": {
+    "status": "no-short-exact-match",
+    "name": "medicine ball chest pass run release",
+    "video": null,
+    "originalName": "medicine ball chest push with run release",
+    "reviewedAlias": "medicine ball chest pass run release"
+  },
+  "3013": {
+    "status": "no-short-exact-match",
+    "name": "glute bridge on floor",
+    "video": null,
+    "originalName": "low glute bridge on floor",
+    "reviewedAlias": "glute bridge on floor"
+  },
+  "1304": {
+    "status": "no-short-exact-match",
+    "name": "plyometric medicine ball chest push push up",
+    "video": null,
+    "originalName": "medicine ball chest push multiple response",
+    "reviewedAlias": "plyometric medicine ball chest push push up"
+  },
+  "1303": {
+    "status": "no-short-exact-match",
+    "name": "medicine ball chest pass three point stance",
+    "video": null,
+    "originalName": "medicine ball chest push from 3 point stance",
+    "reviewedAlias": "medicine ball chest pass three point stance"
+  },
+  "1305": {
+    "status": "no-short-exact-match",
+    "name": "kneeling medicine ball chest pass fall push up",
+    "video": null,
+    "originalName": "medicine ball chest push single response",
+    "reviewedAlias": "kneeling medicine ball chest pass fall push up"
+  },
+  "1401": {
+    "status": "matched",
+    "name": "bar muscle up",
+    "video": {
+      "id": "OCg3UXgzftc",
+      "title": "Kipping Bar Muscle-Up",
+      "by": "CrossFit",
+      "duration": 47,
+      "start": 0,
+      "end": 47,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "muscle-up (on vertical bar)",
+    "reviewedAlias": "bar muscle up"
+  },
+  "2328": {
+    "status": "matched",
+    "name": "close grip push up feet on stability ball",
+    "video": {
+      "id": "Iglts1IiF0E",
+      "title": "Close Grip Push up w Feet on a Ball",
+      "by": "CrankTraining",
+      "duration": 35,
+      "start": 0,
+      "end": 35,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "narrow push-up on exercise ball",
+    "reviewedAlias": "close grip push up feet on stability ball"
+  },
+  "1421": {
+    "status": "no-short-exact-match",
+    "name": "kneeling forearm triceps push up",
+    "video": null,
+    "originalName": "modified push up to lower arms",
+    "reviewedAlias": "kneeling forearm triceps push up"
+  },
+  "3144": {
+    "status": "matched",
+    "name": "seated resistance band row",
+    "video": {
+      "id": "whSXi-EXbqI",
+      "title": "Seated Row - 15-Minute Resistance Band Workout",
+      "by": "3v",
+      "duration": 25,
+      "start": 0,
+      "end": 25,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "resistance band seated straight back row",
+    "reviewedAlias": "seated resistance band row"
+  },
+  "0670": {
+    "status": "matched",
+    "name": "behind neck pull up",
+    "video": {
+      "id": "TMlfNLEU7jU",
+      "title": "How to sculpt your physique with amazing results! (Behind the neck pull-up) #calisthenics #short",
+      "by": "Mr. Fit",
+      "duration": 10,
+      "start": 0,
+      "end": 10,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "rear pull-up",
+    "reviewedAlias": "behind neck pull up"
+  },
+  "2205": {
+    "status": "no-short-exact-match",
+    "name": "foam roller hip flexor lat stretch",
+    "video": null,
+    "originalName": "roller hip lat stretch",
+    "reviewedAlias": "foam roller hip flexor lat stretch"
+  },
+  "1707": {
+    "status": "matched",
+    "name": "stability ball prone hip twist",
+    "video": {
+      "id": "wBphRVXzUbY",
+      "title": "Prone Hip Twist with Swiss Ball",
+      "by": "USA Swimming",
+      "duration": 163,
+      "start": 61,
+      "end": 101,
+      "playbackLimit": 40,
+      "match": "exact-title-40-second-excerpt"
+    },
+    "originalName": "prone twist on stability ball",
+    "reviewedAlias": "stability ball prone hip twist"
+  },
+  "1467": {
+    "status": "no-short-exact-match",
+    "name": "forearm triceps push up",
+    "video": null,
+    "originalName": "push-up on lower arms",
+    "reviewedAlias": "forearm triceps push up"
+  },
+  "2207": {
+    "status": "no-short-exact-match",
+    "name": "side lying foam roller lat stretch",
+    "video": null,
+    "originalName": "roller side lat stretch",
+    "reviewedAlias": "side lying foam roller lat stretch"
+  },
+  "2209": {
+    "status": "no-short-exact-match",
+    "name": "single leg seated foam roller shoulder flexion stretch",
+    "video": null,
+    "originalName": "roller seated single leg shoulder flexor depresor retractor",
+    "reviewedAlias": "single leg seated foam roller shoulder flexion stretch"
+  },
+  "2203": {
+    "status": "no-short-exact-match",
+    "name": "seated foam roller shoulder flexion stretch",
+    "video": null,
+    "originalName": "roller seated shoulder flexor depresor retractor",
+    "reviewedAlias": "seated foam roller shoulder flexion stretch"
+  },
+  "1464": {
+    "status": "matched",
+    "name": "45 degree leg press",
+    "video": {
+      "id": "q4W4_VJbKW0",
+      "title": "How To Do A 45 Degree Leg Press",
+      "by": "PureGym",
+      "duration": 11,
+      "start": 0,
+      "end": 11,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "sled 45\u0432\u00b0 leg press (back pov)",
+    "reviewedAlias": "45 degree leg press"
+  },
+  "0754": {
+    "status": "no-short-exact-match",
+    "name": "smith decline reverse grip bench press",
+    "video": null,
+    "originalName": "smith decline reverse-grip press",
+    "reviewedAlias": "smith decline reverse grip bench press"
+  },
+  "1626": {
+    "status": "no-short-exact-match",
+    "name": "smith decline close reverse grip bench press",
+    "video": null,
+    "originalName": "smith machine reverse decline close grip bench press",
+    "reviewedAlias": "smith decline close reverse grip bench press"
+  },
+  "0725": {
+    "status": "matched",
+    "name": "one arm push up",
+    "video": {
+      "id": "eK_4YyTnQ5s",
+      "title": "The Only One Arm Push Up Guide You Will Ever Need",
+      "by": "Stozfit",
+      "duration": 12,
+      "start": 0,
+      "end": 12,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "single arm push-up",
+    "reviewedAlias": "one arm push up"
+  },
+  "2142": {
+    "status": "matched",
+    "name": "ski erg technique",
+    "video": {
+      "id": "cLlLeDkHxsY",
+      "title": "SKI ERG TECHNIQUE",
+      "by": "Keenan Lee",
+      "duration": 52,
+      "start": 0,
+      "end": 52,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "ski ergometer",
+    "reviewedAlias": "ski erg technique"
+  },
+  "1395": {
+    "status": "matched",
+    "name": "smith seated single leg calf raise",
+    "video": {
+      "id": "Nd25-BniuGQ",
+      "title": "Seated Calf Raise on Smith Machine Single Leg",
+      "by": "The Knee Resource",
+      "duration": 16,
+      "start": 0,
+      "end": 16,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "smith seated one leg calf raise",
+    "reviewedAlias": "smith seated single leg calf raise"
+  },
+  "0769": {
+    "status": "no-short-exact-match",
+    "name": "smith machine sprint lunge",
+    "video": null,
+    "originalName": "smith sprint lunge",
+    "reviewedAlias": "smith machine sprint lunge"
+  },
+  "0835": {
+    "status": "no-short-exact-match",
+    "name": "weighted stability ball back extension",
+    "video": null,
+    "originalName": "weighted hyperextension (on stability ball)",
+    "reviewedAlias": "weighted stability ball back extension"
+  },
+  "1309": {
+    "status": "matched",
+    "name": "smith wide grip decline bench press",
+    "video": {
+      "id": "jAHuGh0kHfo",
+      "title": "Decline Bench Press - Smith Machine - Wide Grip",
+      "by": "Leif Anderson",
+      "duration": 12,
+      "start": 0,
+      "end": 12,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "smith wide grip decline bench press",
+    "reviewedAlias": "smith wide grip decline bench press"
+  },
+  "2987": {
+    "status": "matched",
+    "name": "weighted close grip chin up",
+    "video": {
+      "id": "S5ulL6sihqY",
+      "title": "Weighted Close Grip Chin Up",
+      "by": "Strength For Endurance",
+      "duration": 35,
+      "start": 0,
+      "end": 35,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "weighted close grip chin-up on dip cage",
+    "reviewedAlias": "weighted close grip chin up"
+  },
+  "0772": {
+    "status": "no-short-exact-match",
+    "name": "smith standing behind neck shoulder press",
+    "video": null,
+    "originalName": "smith standing behind head military press",
+    "reviewedAlias": "smith standing behind neck shoulder press"
+  },
+  "3641": {
+    "status": "no-short-exact-match",
+    "name": "weighted kneeling step up",
+    "video": null,
+    "originalName": "weighted kneeling step with swing",
+    "reviewedAlias": "weighted kneeling step up"
+  },
+  "3290": {
+    "status": "matched",
+    "name": "weighted one arm pull up",
+    "video": {
+      "id": "76OYP3mu580",
+      "title": "Weighted One Arm Pull Up",
+      "by": "Sam Nijland",
+      "duration": 8,
+      "start": 0,
+      "end": 8,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "weighted one hand pull up",
+    "reviewedAlias": "weighted one arm pull up"
+  },
+  "3312": {
+    "status": "no-short-exact-match",
+    "name": "weighted bar muscle up",
+    "video": null,
+    "originalName": "weighted muscle up (on bar)",
+    "reviewedAlias": "weighted bar muscle up"
+  },
+  "0847": {
+    "status": "no-short-exact-match",
+    "name": "weighted plate seated stability ball curl",
+    "video": null,
+    "originalName": "weighted seated bicep curl (on stability ball)",
+    "reviewedAlias": "weighted plate seated stability ball curl"
+  },
+  "0852": {
+    "status": "no-short-exact-match",
+    "name": "belt squat between benches",
+    "video": null,
+    "originalName": "weighted squat",
+    "reviewedAlias": "belt squat between benches"
+  },
+  "0849": {
+    "status": "no-short-exact-match",
+    "name": "weighted plate seated stability ball torso rotation",
+    "video": null,
+    "originalName": "weighted seated twist (on stability ball)",
+    "reviewedAlias": "weighted plate seated stability ball torso rotation"
+  },
+  "1767": {
+    "status": "no-short-exact-match",
+    "name": "weighted parallel bar triceps dip",
+    "video": null,
+    "originalName": "weighted triceps dip on high parallel bars",
+    "reviewedAlias": "weighted parallel bar triceps dip"
+  },
+  "0859": {
+    "status": "matched",
+    "name": "wrist roller exercise",
+    "video": {
+      "id": "-lOFG0U_rlY",
+      "title": "Wrist Roller - Forearm Exercise - Bodybuilding.com",
+      "by": "Bodybuilding.com",
+      "duration": 40,
+      "start": 0,
+      "end": 40,
+      "match": "exact-title-tokens"
+    },
+    "originalName": "wrist rollerer",
+    "reviewedAlias": "wrist roller exercise"
+  }
+}

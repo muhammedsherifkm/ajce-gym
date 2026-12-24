@@ -6,3 +6,12 @@ dist/
 preview.png
 
 public/videos/
+
+# Local visual source-review artifacts
+*-review-*.png
+unmatched-*.png
+review-ambiguous.png
+library-review.png
+verify-fly.png
+data/trainingpeaks-exercise-index.pdf
+data/trainingpeaks-index.txt

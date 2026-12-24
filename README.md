@@ -45,6 +45,18 @@ GIFs are shown at their original 180 × 180 resolution with Gym visual attributi
 
 ## Current interface
 
-AJCE-GYM uses the supplied club logo in the header and browser icon. Machine display names omit colors; existing QR URLs remain valid. Machine cards use static movement thumbnails (unidentified stations use the club logo). The movement panel shows a clean GIF next to an embedded reference video when a matching video is available. GIF attribution sits below the panel.
+AJCE-GYM uses the supplied club logo in the header and browser icon. Machine display names omit colors; existing QR URLs remain valid. Machine cards use movement thumbnails; unidentified stations use walkthrough photographs. The movement panel shows a clean GIF next to an embedded reference video when a matching video is available. GIF attribution sits below the panel.
 
-All 1,324 exercises remain searchable by their individual names. `public/workout-groups.json` organizes them into 1,150 movement guides, with 141 groups containing variants. Grouping is conservative: equipment and movement stay the same while explicit one-arm, grip, and numbered variants can share a guide. Workout links select the requested variation, and related GIFs appear together for comparison. Video coverage comes from the curated exercise matches; exercises without a verified match show a clear empty state.
+All 1,324 exercises remain searchable by their individual names. `public/workout-groups.json` organizes them into 1,150 movement guides, with 141 groups containing variants. Grouping is conservative: equipment and movement stay the same while explicit one-arm, grip, and numbered variants can share a guide. Workout links select the requested variation, and related GIFs appear together for comparison. Each variation resolves its own GIF and video source. Current source coverage is recorded in VIDEO_COVERAGE.json.
+
+## Exercise-focused routes and videos
+
+The homepage and `/exercise/` show all 1,324 individual exercises. `/machines/` contains physical AJCE equipment. Existing machine URLs and `/workouts/` links remain supported.
+
+`public/exercise-videos.json` maps an exercise ID to its own short video, not to a broad family. The variation tabs update the GIF, video, credit, and selected exercise together. The dual fly station offers chest fly and reverse fly; the dedicated pec deck stays chest-only. Unidentified station cards use walkthrough photos.
+
+`VIDEO_COVERAGE.json` records matched and unresolved sources. The sourcing script checks YouTube titles and durations; those checks do not establish that every video was visually reviewed. Embedded playback is capped at 60 seconds; exact-title Shorts without native duration metadata use a 40-second window. Videos with obvious opposing-direction or body-position title conflicts are rejected. If no matching source has been found, the page shows the GIF without an empty video panel.
+
+`EXERCISE_VIDEO_LINKS.csv` is the reviewable per-exercise source list. Source metadata is collected by `scripts/source-youtube*.py`; `scripts/export-exercise-videos.mjs` applies the title conflict checks and playback limits. `scripts/check-exercise-focus.mjs` checks routes, synchronized variations, thumbnail coverage, and the clip duration limits.
+
+Current source coverage and outstanding exercises are recorded in `VIDEO_COVERAGE.json` and `EXERCISE_VIDEO_LINKS.csv`. The audit distinguishes curated playback checks from automated title matching.

@@ -1,0 +1,10 @@
+import fs from 'node:fs';import {chromium} from 'playwright';
+const all=JSON.parse(fs.readFileSync('public/workouts.json'));const cs=JSON.parse(fs.readFileSync('data/video-candidates-for-review.json'));const chosen={'1714':'d9jyPzTlD1A','1662':'VSb8G86fBXs','1416':'YZb1joj7AME','2403':'kIc34vC1v_8','3013':'y5f-IZo5AZY','3162':'KiePlkipB38','0425':'pVIB4MDykzc','1333':'2fzSz0RGsQ4','1341':'7SVqpYrzuSQ','3195':'Uodh0ZoVH4c','1736':'7wEZJsTn6PY','2293':'k4IwvunjPxQ','1621':'TO--mSvD-0k','1618':'5p7J5N9WEUQ','1730':'CF3YNxzBUoA','1739':'EpxaMiaq088','1626':'fg3QlcAwGaY','0772':'MWV_2cOVfs8','1767':'VSwjCH4pFzc','0852':'Jh7wjbHlRz4'};fs.writeFileSync('data/review-selection-extra.json',JSON.stringify(chosen));
+const b=await chromium.launch({headless:true,executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe'});const p=await b.newPage({viewport:{width:1500,height:1800}});const entries=Object.entries(chosen);
+for(let n=0;n<Math.ceil(entries.length/8);n++){
+ await p.goto('http://localhost:4173/ajce-gym/');await p.setContent(`<style>body{font:16px Arial;background:#eee}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.tile{background:white;padding:14px}.tile>div{display:flex;align-items:center;gap:10px}img{width:180px;height:180px}iframe{width:490px;height:270px;border:0}h3{font-size:15px;margin:5px 0 10px}</style><div class="grid">${entries.slice(n*8,n*8+8).map(([id,vid])=>{const e=all.find(e=>e.id===id);return `<section class="tile"><h3>${id} · ${e.name}</h3><div><img src="http://localhost:4173/ajce-gym/${e.gif}"><iframe src="https://www.youtube-nocookie.com/embed/${vid}?autoplay=1&mute=1&enablejsapi=1" allow="autoplay; encrypted-media"></iframe></div></section>`}).join('')}</div>`);
+ await p.waitForTimeout(5500);
+ for(const frame of p.frames().filter(f=>f.url().includes('youtube-nocookie.com/embed/'))){try{await frame.locator('video').evaluate(v=>{if(Number.isFinite(v.duration)){v.pause();v.currentTime=Math.min(v.duration-.2,v.duration*.5);}} ,{timeout:500});}catch{}}
+ await p.waitForTimeout(1500);await p.screenshot({path:`extra-review-${n+1}.png`,fullPage:true});console.log('Extra review',n+1);
+}
+await b.close();

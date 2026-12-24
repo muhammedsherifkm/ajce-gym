@@ -1,10 +1,2 @@
-import {chromium} from 'playwright';
-import fs from 'node:fs';
-const b=await chromium.launch({headless:true,executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe'});const p=await b.newPage({viewport:{width:1440,height:1000}});const errors=[];p.on('pageerror',e=>errors.push(e.message));const base=process.env.AJCE_SMOKE_BASE??'http://localhost:4173/ajce-gym/';
-await p.goto(base);await p.locator('.machine-card').first().waitFor();if(await p.locator('.machine-card img').count()!==57)throw Error('Missing thumbnails');await p.screenshot({path:'review-home.png'});
-await p.goto(base+'pecdeck/');await p.locator('#machine-gif').waitFor();if(await p.locator('.video-canvas iframe').count()!==1)throw Error('Missing video');await p.screenshot({path:'review-guide.png',fullPage:true});
-await p.goto(base+'workouts/');await p.locator('.workout-tile').first().waitFor();await p.locator('#workout-search').fill('bench press');await p.locator('.workout-tile').first().click();await p.locator('.workout-instructions').waitFor();await p.screenshot({path:'review-workout.png',fullPage:true});
-const groups=JSON.parse(fs.readFileSync('public/workout-groups.json'));const group=groups.find(g=>g.ids.length>2);await p.goto(base+'workouts/'+group.slug+'/');await p.locator('.variation-grid').waitFor();if(await p.locator('.variation-grid article').count()!==group.ids.length)throw Error('Missing variations');
-await p.setViewportSize({width:390,height:844});await p.goto(base+'pecdeck/');await p.locator('#machine-gif').waitFor();await p.screenshot({path:'review-mobile.png',fullPage:true});if(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1))throw Error('Overflow');
-if(groups.flatMap(g=>g.ids).length!==1324||new Set(groups.flatMap(g=>g.ids)).size!==1324)throw Error('Lost exercises');
-if(errors.length)throw Error(errors.join('\n'));console.log('Passed thumbnails, GIF + video, workout navigation, grouped variations, all 1,324 IDs, mobile layout.');await b.close();
+// Shared regression suite for the current exercise-focused interface.
+import './check-exercise-focus.mjs';
