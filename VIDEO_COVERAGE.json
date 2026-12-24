@@ -1,7 +1,7 @@
 {
   "total": 1324,
-  "matched": 1305,
-  "needsSource": 19,
+  "matched": 1306,
+  "needsSource": 18,
   "method": "Curated matches plus automatic exercise-title and duration checks; not a visual review of all videos. Exact-title Shorts without duration metadata and longer exact-name demonstrations use a 40-second embedded playback window.",
   "exercises": [
     {
@@ -1792,9 +1792,9 @@
     {
       "exerciseId": "3167",
       "name": "bodyweight squatting row (with towel)",
-      "status": "needs-source",
-      "url": "",
-      "seconds": null
+      "status": "matched",
+      "url": "https://www.youtube.com/watch?v=4Lgu3QQkfG0",
+      "seconds": 19
     },
     {
       "exerciseId": "1373",
